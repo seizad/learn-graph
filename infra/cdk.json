@@ -1,0 +1,8 @@
+{
+  "app": "npx tsx bin/app.ts",
+  "context": {
+    "githubRepo": "seizad/learn-graph",
+    "openAiModel": "gpt-6-luna",
+    "dailyGenerationLimit": "300"
+  }
+}

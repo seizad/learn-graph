@@ -1,0 +1,12 @@
+{
+  "name": "learn-graph",
+  "private": true,
+  "workspaces": ["api", "web", "infra"],
+  "scripts": {
+    "dev:api": "npm run dev -w api",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web && npm run typecheck -w api && npm run typecheck -w infra",
+    "test": "npm test -w api",
+    "deploy": "npm run build -w web && npm run deploy -w infra"
+  }
+}
